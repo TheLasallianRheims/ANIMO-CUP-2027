@@ -3,18 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
+    <title>Animo Cup 2026 | Home</title>
 
-  <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+
+    <!-- Google Fonts to match the bold geometric headers and clean UI text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="index.css">
     <link rel="stylesheet" href="nav-bar/responsive-nav.css">
     <script src="nav-bar/nav.js" defer></script>
-
 </head>
 <body>
 
-        <header class="navbar" id="navbar">
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
         <a href="index.html" class="logo">
             <img src="assets/logo.png" alt="ANIMO CUP Logo">
         </a>
@@ -22,13 +27,78 @@
             <img src="assets/white-menu.svg" alt="">
         </button>
         <nav class="nav-buttons" id="nav-menu" aria-label="Main navigation">
-            <a class="nav-button" href="index.html">Home</a>
+            <a class="nav-button active" href="index.html">Home</a>
             <a class="nav-button" href="daily-updates.html">Daily Updates</a>
             <a class="nav-button" href="photo-album.html">Photo Album</a>
             <a class="nav-button" href="videos.html">Videos</a>
             <a class="nav-button" href="about.html">About</a>
             <a class="nav-button" href="past.html">Past</a>
         </nav>
-        </header>
+    </header>
+
+    <!-- MAIN HOMEPAGE WRAPPER -->
+    <main class="home">
+        
+        <!-- HERO SECTION -->
+        <section class="hero-section">
+            <!-- Geometric Background Layers -->
+            <div class="hero-bg-shapes" aria-hidden="true">
+                <div class="shape-top-left-triangle"></div>
+                <div class="shape-right-dark-panel"></div>
+                <div class="shape-diagonal-ribbon"></div>
+                <div class="shape-soft-circle"></div>
+                <div class="shape-bottom-stair-1"></div>
+                <div class="shape-bottom-stair-2"></div>
+                <div class="shape-bottom-stair-3"></div>
+                <div class="shape-accent-shard-1"></div>
+                <div class="shape-accent-shard-2"></div>
+            </div>
+
+            <!-- Left Column: Typography & CTA -->
+            <div class="hero-content">
+                <p class="hero-subtitle">2026 SPORTS TOURNAMENT</p>
+                <h1 class="hero-title">
+                    <span class="title-animo">ANIMO</span>
+                    <span class="title-cup">CUP</span>
+                </h1>
+                <p class="hero-slogan">“Fostering Lasallian excellence.”</p>
+                <a href="#quick-links" class="explore-btn">
+                    <span>EXPLORE</span>
+                    <svg width="22" height="14" viewBox="0 0 22 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M1 7H20M20 7L14 1M20 7L14 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Right Column: Logo Watermark, Shuttlecock & Net -->
+            <div class="hero-graphics" aria-hidden="true">
+                <img src="assets/logo.png" alt="" class="hero-watermark-logo">
+                <img src="assets/shuttlecock.png" alt="" class="hero-shuttlecock">
+                <img src="assets/net.svg" alt="" class="hero-net">
+            </div>
+        </section>
+
+        <!-- BOTTOM QUICK NAVIGATION BAR -->
+        <section class="quick-links-bar" id="quick-links" aria-label="Quick section links">
+            <a href="daily-updates.html" class="quick-link-item">
+                <img src="assets/daily-updates.svg" alt="" class="quick-icon">
+                <span>Daily Updates</span>
+            </a>
+            <a href="photo-album.html" class="quick-link-item">
+                <img src="assets/photo-album.svg" alt="" class="quick-icon">
+                <span>Photo Album</span>
+            </a>
+            <a href="videos.html" class="quick-link-item">
+                <img src="assets/videos.svg" alt="" class="quick-icon">
+                <span>Videos</span>
+            </a>
+            <a href="about.html" class="quick-link-item">
+                <img src="assets/about.svg" alt="" class="quick-icon">
+                <span>About</span>
+            </a>
+        </section>
+
+    </main>
+
 </body>
 </html>
