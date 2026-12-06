@@ -3,6 +3,10 @@
     --navbar-text: #FFFFFF;
 }
 
+* {
+    box-sizing: border-box;
+}
+
 html {
     scroll-behavior: smooth;
     margin: 0;
@@ -13,6 +17,8 @@ html {
 
 body {
     margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: var(--color-bg-mint);
     overflow-x: hidden;
     scrollbar-width: none;
     -ms-overflow-style: none;
@@ -23,78 +29,66 @@ body::-webkit-scrollbar {
     display: none;
 }
 
-.home {
-    width: 100%;
-    height: 100svh;
-    overflow: visible;
-    position: relative;
-    margin: auto; 
-}
-
-.hero-section {
-    position: relative;
-    display: flow-root;
-}
+/* NAVBAR */
 
 .navbar {
     display: flex;
-    justify-content: center;
-    padding: 0 0 0 12px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 3.5vw 0 32px;
     position: fixed;
     top: 0;
     left: 0;
+    height: var(--navbar-height, 104px);
     z-index: 1000;
-    background-color: transparent;
     width: 100%;
-    box-sizing: border-box;
-    overflow: hidden;
     background-color: var(--navbar-color);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    height: 76px;
+}
+
+.logo img {
+    width: clamp(62px, 7.5vw, 84px);
+    height: auto;
+}
+
+.menu {
+    display: none; /* Handled by responsive-nav.css on mobile */
+    background: none;
+    border: none;
+    cursor: pointer;
 }
 
 .nav-buttons {
     display: flex;
-    width: 90vw;
-    max-width: 1114px;
-    height: 63px;
+    align-items: center;
     justify-content: flex-end;
-    gap: clamp(12px, 3.75vw, 48px);
-    margin-top: 35px;
-    margin-left: auto;
-    margin-right: 3vw;
+    gap: clamp(20px, 3.6vw, 52px);
 }
 
 .nav-button {
-    font-size: clamp(12px, 2.95vw, 25px);
-    font-family: Inter, sans-serif;
+    font-size: clamp(17px, 1.85vw, 23px);
+    font-family: 'Inter', sans-serif;
     font-weight: 700;
     color: var(--navbar-text);
     text-decoration: none;
     white-space: nowrap;
-    flex-shrink: 0;
+    padding-bottom: 5px;
+    border-bottom: 3px solid transparent;
+    transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
-.nav-icons {
-    display: flex;
-    align-items: flex-start;
-    gap: 18px;
+.nav-button:hover,
+.nav-button.active {
+    border-bottom-color: #FFFFFF;
 }
 
 .nav-button:hover {
-    text-decoration: underline;
-    text-decoration-color: var(--color-accent-gold);
     transform: translateY(-2px);
-    transform: scale(1.05);
 }
 
-.logo {
-    position: absolute;
-    left: 12px;
-    width: 63px;
-    height: 63px;
-    margin-top: 12px;
-}
-
-.logo img {
-    width: clamp(60px, 10vw, 80px);
-    height: auto;
-}
+/* MAIN LAYOUT AND HERO SECTION */
