@@ -3,6 +3,7 @@
     --navbar-text: #FFFFFF;
     --page-title-color: #079447;
     --sub-title-color: #01512C;
+    --color-bright-green: #099A48;
 }
 
 * {
@@ -118,42 +119,35 @@ body::-webkit-scrollbar {
     color: var(--sub-title-color);
 }
 
-.upper-left-shape {
+/* Top-left small bright green corner triangle */
+.shape-top-left-triangle {
     position: absolute;
     top: 97px;
-    left: 0;
+    left: 0px;
+    width: 100px;
+    height: 90px;
+    background-color: var(--color-bright-green);
+    clip-path: polygon(0 0, 100% 0, 0 100%);
     z-index: 1;
-    line-height: 0;
 }
 
-.upper-left-shape img {
-    display: block;
-    width: 94px;
-    height: 83px;
+.shape-top-right-triangle {
+    position: absolute;
+    top: 97px;
+    right: 0px;
+    width: 100px;
+    height: 90px;
+    background-color: var(--color-bright-green);
+    clip-path: polygon(0 0, 100% 0, 100% 100%);
+    z-index: 1;
 }
 
 @media (max-width: 872px) {
-    .upper-left-shape {
+    .shape-top-left-triangle {
         top: 79px;
     }
-}
 
-.upper-right-shape {
-    position: absolute;
-    top: 97px;
-    right: -1.2px;
-    z-index: 1;
-    line-height: 0;
-}
-
-.upper-right-shape img {
-    display: block;
-    width: 94px;
-    height: 83px;
-}
-
-@media (max-width: 872px) {
-    .upper-right-shape {
+    .shape-top-right-triangle {
         top: 79px;
     }
 }
