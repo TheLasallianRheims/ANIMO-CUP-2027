@@ -122,9 +122,9 @@ body::-webkit-scrollbar {
 /* Top-left small bright green corner triangle */
 .shape-top-left-triangle {
     position: absolute;
-    top: 97px;
+    top: 104px;
     left: 0px;
-    width: 100px;
+    width: 90px;
     height: 90px;
     background-color: var(--color-bright-green);
     clip-path: polygon(0 0, 100% 0, 0 100%);
@@ -146,7 +146,6 @@ body::-webkit-scrollbar {
     .shape-top-left-triangle {
         top: 79px;
     }
-
     .shape-top-right-triangle {
         top: 79px;
     }
